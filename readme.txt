@@ -27,7 +27,6 @@ With this plugin activated, the output buffer is cleaned before anything is sent
 - All themes and plugins
 
 * [Live Demo](https://turbo-addons.com/xml-auto-fixer-for-wordpress-sitemap)
-* [About Author]()
 
 **No settings page. No configuration. Just activate and forget.**
 
