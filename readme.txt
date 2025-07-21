@@ -1,6 +1,6 @@
-=== XML Auto Fixer for WordPress Sitemap ===  
+=== XML Auto Fixer for Sitemap ===  
 Contributors: TurboAddons, wpanik, sharifok, rabiulalam01833, siraji2017
-Tags: xml whitespace remover, fix sitemap xml, rss error, wordpress xml fix, sitemap not working
+Tags: xml whitespace remover, fix sitemap xml, rss error, xml fix, sitemap not working
 Requires at least: 5.2 
 Tested up to: 6.8
 Requires PHP: 7.2
@@ -12,7 +12,7 @@ Automatically removes whitespace before XML declarations in WordPress sitemaps, 
 
 == Description ==
 
-**XML Auto Fixer for WordPress Sitemap** is a lightweight plugin that automatically removes unwanted spaces or blank lines before the XML declaration (`<?xml version="1.0" ... ?>`) in your WordPress output.
+**XML Auto Fixer for Sitemap** is a lightweight plugin that automatically removes unwanted spaces or blank lines before the XML declaration (`<?xml version="1.0" ... ?>`) in your WordPress output.
 
 This small whitespace, often caused by themes or plugins, breaks XML feeds and causes browser or validator errors like:
 
@@ -71,4 +71,4 @@ No. It's designed to be automatic. Activate and you’re done.
 * Automatically removes whitespace before XML declarations
 
 ## License
-XML Auto Fixer for WordPress Sitemap is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
+XML Auto Fixer for Sitemap is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
