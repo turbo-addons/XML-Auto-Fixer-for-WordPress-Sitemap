@@ -13,6 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
+    
 }
 
 if ( ! class_exists( 'XMLWF_XML_Whitespace_Fix' ) ) :
