@@ -5,7 +5,7 @@
  * Description: Automatically removes whitespace before XML declarations in WordPress sitemaps, RSS, and feed outputs to prevent 'XML declaration not at start' errors.
  * Version: 1.0.0
  * Author: Turbo Addons
- * Author URI: https://turbo-addons.com/xml-auto-fixer-for-wordpress-sitemap
+ * Author URI: https://turbo-addons.com
  * License: GPL2+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: xml-auto-fixer-for-sitemap
