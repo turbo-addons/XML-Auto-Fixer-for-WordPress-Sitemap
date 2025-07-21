@@ -8,7 +8,7 @@
  * Author URI: https://turbo-addons.com/xml-auto-fixer-for-wordpress-sitemap
  * License: GPL2+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: xmlwf-xml-whitespace-fixer
+ * Text Domain: xml-auto-fixer-for-sitemap
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
