@@ -8,7 +8,7 @@ Stable tag: 1.0.0
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
-Automatically removes whitespace before XML declarations in WordPress sitemaps, RSS, and feed outputs to prevent "XML declaration not at start of document" errors. No setup needed. Just activate.
+Fixes XML declaration errors in sitemaps and RSS by removing leading whitespace. Just activate, no setup required.
 
 == Description ==
 
