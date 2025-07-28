@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: XML Auto Fixer for Sitemap
+ * Plugin Name: Whitespace Fixer for XML Sitemap
  * Plugin URI: https://turbo-addons.com/xml-auto-fixer-for-wordpress-sitemap
  * Description: Automatically removes whitespace before XML declarations in WordPress sitemaps, RSS, and feed outputs to prevent 'XML declaration not at start' errors.
  * Version: 1.0.0
@@ -8,28 +8,28 @@
  * Author URI: https://turbo-addons.com
  * License: GPL2+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: xml-auto-fixer-for-sitemap
+ * Text Domain: whitespace-fixer-for-xml-sitemap
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-if ( ! class_exists( 'XMLWF_XML_Whitespace_Fix' ) ) :
+if ( ! class_exists( 'WFXS_XML_Whitespace_Fix' ) ) :
 
-final class XMLWF_XML_Whitespace_Fix {
+final class WFXS_XML_Whitespace_Fix {
 
     /**
      * Holds the singleton instance.
      *
-     * @var XMLWF_XML_Whitespace_Fix|null
+     * @var WFXS_XML_Whitespace_Fix|null
      */
     private static $instance = null;
 
     /**
      * Get the singleton instance.
      *
-     * @return XMLWF_XML_Whitespace_Fix
+     * @return WFXS_XML_Whitespace_Fix
      */
     public static function get_instance() {
         if ( null === self::$instance ) {
@@ -97,6 +97,6 @@ final class XMLWF_XML_Whitespace_Fix {
     private function __wakeup() {}
 }
 
-XMLWF_XML_Whitespace_Fix::get_instance();
+WFXS_XML_Whitespace_Fix::get_instance();
 
 endif;

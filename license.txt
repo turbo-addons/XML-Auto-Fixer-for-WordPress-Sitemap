@@ -1,4 +1,4 @@
-XML Auto Fixer for Sitemap - WordPress Plugin
+Whitespace Fixer for XML Sitemap - WordPress Plugin
 Copyright (C) 2025 Turbo Addons
 
 This program is free software; you can redistribute it and/or modify
