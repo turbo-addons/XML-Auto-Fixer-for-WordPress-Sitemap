@@ -1,5 +1,5 @@
 === Whitespace Fixer for XML Sitemap ===  
-Contributors: TurboAddons, wpanik, sharifok, rabiulalam01833, siraji2017
+Contributors: TurboAddons, wpanik, sharifok, siraji2017, rabiulalam01833
 Tags: xml whitespace remover, fix sitemap xml, rss error, xml fix, sitemap not working
 Requires at least: 5.2 
 Tested up to: 6.8
@@ -16,7 +16,7 @@ Fixes XML declaration errors in sitemaps and RSS by removing leading whitespace.
 
 This small whitespace, often caused by themes or plugins, breaks XML feeds and causes browser or validator errors like:
 
-`XML declaration allowed only at the start of the document`
+XML declaration allowed only at the start of the document
 
 With this plugin activated, the output buffer is cleaned before anything is sent to the browser—ensuring your sitemaps and RSS feeds are valid and readable by search engines like Google.
 
@@ -40,9 +40,11 @@ With this plugin activated, the output buffer is cleaned before anything is sent
 
 == Screenshots ==
 
-1. XML sitemap loads cleanly after plugin activation (no errors)
+1. Browser error message without the plugin (before fix)
 
 2. Browser error message without the plugin (before fix)
+
+3. XML sitemap loads cleanly after plugin activation (no errors)
 
 == Installation ==
 
