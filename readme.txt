@@ -14,6 +14,8 @@ Fixes XML declaration errors in sitemaps and RSS by removing leading whitespace.
 
 **Whitespace Fixer for XML Sitemap** is a lightweight plugin that automatically removes unwanted spaces or blank lines before the XML declaration (`<?xml version="1.0" ... ?>`) in your WordPress output.
 
+https://youtu.be/CvXXCGxMTqk?feature=shared
+
 This small whitespace, often caused by themes or plugins, breaks XML feeds and causes browser or validator errors like:
 
 XML declaration allowed only at the start of the document
