@@ -1,6 +1,6 @@
 === Whitespace Fixer for XML Sitemap ===  
 Contributors: TurboAddons, wpanik, sharifok, siraji2017, rabiulalam01833
-Tags: xml whitespace remover, fix sitemap xml, rss error, xml fix, sitemap not working
+Tags: xml sitemap fix, xml whitespace remover, fix xml declaration error, rss feed error, sitemap not showing
 Requires at least: 5.2 
 Tested up to: 6.8
 Requires PHP: 7.2
@@ -28,7 +28,7 @@ With this plugin activated, the output buffer is cleaned before anything is sent
 - Other Seo Tools
 - All themes and plugins
 
-* [Live Demo](https://turbo-addons.com/xml-auto-fixer-for-wordpress-sitemap)
+* [Live Demo](https://wp-turbo.com/whitespace-fixer-for-xml-sitemap/)
 
 **No settings page. No configuration. Just activate and forget.**
 
@@ -73,6 +73,12 @@ No. It's designed to be automatic. Activate and you’re done.
 = 1.0.0 =
 * Initial release
 * Automatically removes whitespace before XML declarations
+
+= 1.0.1 =
+* Improved output sanitization to enhance overall security and prevent unwanted data leakage.
+* Added stricter header validation before applying whitespace cleanup for safer XML response handling.
+* Optimized output buffer handling to ensure better compatibility with caching and SEO plugins.
+* Improved performance and reduced risk of accidental whitespace removal in non-XML outputs.
 
 ## License
 Whitespace Fixer for XML Sitemap is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
