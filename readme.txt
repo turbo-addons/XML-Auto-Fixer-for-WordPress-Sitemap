@@ -1,10 +1,10 @@
 === Whitespace Fixer for XML Sitemap ===  
 Contributors: TurboAddons, wpanik, sharifok, siraji2017, rabiulalam01833
-Tags: xml sitemap fix, xml whitespace remover, fix xml declaration error, rss feed error, sitemap not showing
+Tags: xml, whitespace, error, rss feed error, sitemap
 Requires at least: 5.2 
 Tested up to: 6.8
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
