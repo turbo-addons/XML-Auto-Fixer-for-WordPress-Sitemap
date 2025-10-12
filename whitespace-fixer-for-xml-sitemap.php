@@ -15,6 +15,33 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+/**
+ * -------------------------------------------------
+ * ✅ WPPulse SDK Integration (Plugin Analytics)
+ * -------------------------------------------------
+ */
+
+// ✅ Include SDK
+require_once __DIR__ . '/sdk/wppulse-plugin-analytics-engine-sdk.php';
+
+// ✅ Fetch plugin data automatically
+$plugin_data = get_file_data( __FILE__, [
+	'Name'    => 'Plugin Name',
+	'Version' => 'Version',
+    'TextDomain' => 'Text Domain',
+] );
+
+// ✅ Initialize SDK
+if ( class_exists( 'WPPulse_SDK' ) ) {
+	WPPulse_SDK::init( __FILE__, [
+		'name'     => $plugin_data['Name'],
+		'slug'     => sanitize_title( $plugin_data['TextDomain'] ),
+		'version'  => $plugin_data['Version'],
+        //take note: use your own endpoint here
+		'endpoint' => 'http://turbo-addons.local/wp-json/wppulse/v1/collect',
+	]);
+}
+
 if ( ! class_exists( 'WFXS_XML_Whitespace_Fix' ) ) :
 
 final class WFXS_XML_Whitespace_Fix {
