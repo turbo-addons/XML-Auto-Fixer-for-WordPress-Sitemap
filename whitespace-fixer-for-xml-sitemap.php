@@ -3,7 +3,7 @@
  * Plugin Name: Whitespace Fixer for XML Sitemap
  * Plugin URI: https://wp-turbo.com/whitespace-fixer-for-xml-sitemap/
  * Description: Automatically removes whitespace before XML declarations in WordPress sitemaps, RSS, and feed outputs to prevent 'XML declaration not at start' errors.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Turbo Addons
  * Author URI: https://turbo-addons.com
  * License: GPL2+
@@ -15,31 +15,26 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-/**
- * -------------------------------------------------
- * ✅ WPPulse SDK Integration (Plugin Analytics)
- * -------------------------------------------------
- */
-
 // ✅ Include SDK
-require_once __DIR__ . '/sdk/wppulse-plugin-analytics-engine-sdk.php';
+require_once __DIR__ . '/wppulse/wppulse-plugin-analytics-engine-sdk.php';
 
 // ✅ Fetch plugin data automatically
 $plugin_data = get_file_data( __FILE__, [
-	'Name'    => 'Plugin Name',
-	'Version' => 'Version',
+    'Name'       => 'Plugin Name',
+    'Version'    => 'Version',
     'TextDomain' => 'Text Domain',
 ] );
 
-// ✅ Initialize SDK
+$plugin_slug = dirname( plugin_basename( __FILE__ ) );
+
+// ✅ Initialize SDK if available
 if ( class_exists( 'WPPulse_SDK' ) ) {
-	WPPulse_SDK::init( __FILE__, [
-		'name'     => $plugin_data['Name'],
-		'slug'     => sanitize_title( $plugin_data['TextDomain'] ),
-		'version'  => $plugin_data['Version'],
-        //take note: use your own endpoint here
-		'endpoint' => 'http://turbo-addons.local/wp-json/wppulse/v1/collect',
-	]);
+    WPPulse_SDK::init( __FILE__, [
+        'name'     => $plugin_data['Name'],
+        'slug'     => $plugin_slug,
+        'version'  => $plugin_data['Version'],
+        'endpoint' => 'https://wp-turbo.com/wp-json/wppulse/v1/collect',
+    ] );
 }
 
 if ( ! class_exists( 'WFXS_XML_Whitespace_Fix' ) ) :

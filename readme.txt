@@ -4,7 +4,7 @@ Tags: xml, whitespace, error, rss feed error, sitemap
 Requires at least: 5.2 
 Tested up to: 6.8
 Requires PHP: 7.2
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
@@ -70,15 +70,19 @@ No. It's designed to be automatic. Activate and you’re done.
 
 == Changelog ==
 
-= 1.0.0 =
-* Initial release
-* Automatically removes whitespace before XML declarations
+= 1.0.2 =
+* Improved performance by reducing unnecessary output buffering.
+* Refactored core cleanup logic for cleaner and more reliable XML output.
 
 = 1.0.1 =
 * Improved output sanitization to enhance overall security and prevent unwanted data leakage.
 * Added stricter header validation before applying whitespace cleanup for safer XML response handling.
 * Optimized output buffer handling to ensure better compatibility with caching and SEO plugins.
 * Improved performance and reduced risk of accidental whitespace removal in non-XML outputs.
+
+= 1.0.0 =
+* Initial release
+* Automatically removes whitespace before XML declarations
 
 ## License
 Whitespace Fixer for XML Sitemap is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).

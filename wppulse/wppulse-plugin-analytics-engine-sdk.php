@@ -269,4 +269,3 @@ class WPPulse_SDK {
 	}
 }
 // phpcs:enable WordPress.WP.I18n.NonSingularStringLiteralDomain, WordPress.WP.I18n.TextDomainMismatch
-
