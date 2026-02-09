@@ -4,7 +4,7 @@ Tags: xml, whitespace, error, rss feed error, sitemap
 Requires at least: 5.2 
 Tested up to: 6.9
 Requires PHP: 7.2
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
@@ -69,6 +69,9 @@ Ensure no theme or plugin is sending output (like `echo`, `var_dump()`, or space
 No. It's designed to be automatic. Activate and you’re done.
 
 == Changelog ==
+
+= 1.0.4 =
+* Improved performance and update security.
 
 = 1.0.3 =
 * Tested up to WordPress 6.9 to ensure full compatibility.
