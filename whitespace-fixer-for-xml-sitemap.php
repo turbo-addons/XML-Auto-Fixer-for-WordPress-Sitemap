@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Whitespace Fixer for XML Sitemap
- * Plugin URI: https://wp-turbo.com/XML-Auto-Fixer-for-WordPress-Sitemap/
+ * Plugin URI: https://wp-turbo.com/whitespace-fixer-for-xml-sitemap/
  * Description: Automatically removes whitespace before XML declarations in WordPress sitemaps, RSS, and feed outputs to prevent 'XML declaration not at start' errors.
  * Version: 1.1.0
  * Author: Turbo Addons
