@@ -2,9 +2,9 @@
 Contributors: TurboAddons, wpanik, sharifok, siraji2017, rabiulalam01833
 Tags: xml, whitespace, error, rss feed error, sitemap
 Requires at least: 5.2 
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.2
-Stable tag: 1.0.5
+Stable tag: 1.1.0
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
@@ -69,6 +69,11 @@ Ensure no theme or plugin is sending output (like `echo`, `var_dump()`, or space
 No. It's designed to be automatic. Activate and you’re done.
 
 == Changelog ==
+
+= 1.1.0 =
+* Added a new status page under Tools → XML Whitespace Fixer.
+* Display plugin, WordPress, and PHP version information.
+* Display XML sitemap URL for quick access.
 
 = 1.0.5 =
 * Added more security and optimized the plugin structure.
