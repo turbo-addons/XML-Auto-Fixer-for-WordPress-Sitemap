@@ -1,10 +1,10 @@
 === Whitespace Fixer for XML Sitemap ===  
-Contributors: TurboAddons, wpanik, sharifok, siraji2017, rabiulalam01833
+Contributors: TurboAddons, wpanik, sharifok, siraji2017
 Tags: xml, whitespace, error, rss feed error, sitemap
 Requires at least: 5.2 
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPL2+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html 
 
@@ -69,6 +69,14 @@ Ensure no theme or plugin is sending output (like `echo`, `var_dump()`, or space
 No. It's designed to be automatic. Activate and you’re done.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fixed leading whitespace removal to target only the start of the document instead of every line.
+* Improved content-type detection so only XML, HTML, and feed responses are processed.
+* Fixed the plugin text domain to match the plugin slug for better translation support.
+* Limited output buffering to sitemap and feed requests for improved performance.
+* Enabled SSL verification for analytics requests and removed leftover debug logging.
+* Cached the support popup check to reduce admin page load overhead.
 
 = 1.1.0 =
 * Added a new status page under Tools → XML Whitespace Fixer.
